@@ -66,13 +66,13 @@ I enjoy transforming complex business requirements into practical, efficient, an
 
 | Project | Description |
 |---|---|
-| [Personal Portfolio](https://mosharafhparvez.vercel.app/) | Professional portfolio showcasing skills and projects |
-| [NGC Journalist Association](https://ngcjournalistassociation.com/) | Official website for Noakhali Government College Journalist Association |
-| NGCAPC Photography Club | Photography club website and digital platform |
-| RestoraX | Restaurant management and POS solution |
-| ChickenShop31 | Restaurant business and management solution |
-| Woksushis | Restaurant website and management solution |
-| [Jersey Haat E-commerce](https://demo-ecom.jerseyhaat.com/) | E-commerce platform with CRM, inventory, customer management, and loyalty points |
+| [Personal Portfolio](https://mosharafhparvez.vercel.app/) | Professional portfolio showcasing skills, experience, and development projects. |
+| [NGC Journalist Association](https://ngcjournalistassociation.com/) | Official website for Noakhali Government College Journalist Association. |
+| [NGCAPC Photography Club](https://ngcapc.com/) | Photography club website and digital platform. |
+| [RestoraX](https://restorax.jerseyhaat.com/) | Restaurant management and POS solution. |
+| [ChickenShop31](https://chickenshop31.fr/) | Restaurant website and business management solution. |
+| [Woksushis](http://woksushis.fr/) | Restaurant website and management solution. |
+| [Jersey Haat E-commerce](https://demo-ecom.jerseyhaat.com/) | E-commerce platform with CRM, customer management, inventory, and loyalty points. |
 
 More projects: [Explore My Portfolio](https://mosharafhparvez.vercel.app/)
 
