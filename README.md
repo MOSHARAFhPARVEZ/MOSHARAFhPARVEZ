@@ -1,148 +1,156 @@
-# Hi 👋, I'm Md Mosharaf Hossain (MH)
+# 👋 Hey, I'm Md Mosharaf Hossain
 
-### Web & Software Developer | Laravel & PHP Specialist
+\<h3 align="center">Web & Software Developer | PHP & Laravel Specialist\</h3>
 
-<p align="center">
-  <a href="https://mosharafhparvez.vercel.app/">Portfolio</a> •
-  <a href="mailto:parveznbh2026@gmail.com">Email</a> •
-  <a href="https://www.linkedin.com/in/md-mosharaf-hossain-144917231/">LinkedIn</a> •
-  <a href="https://github.com/MOSHARAFhPARVEZ">GitHub</a>
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=20C997&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Digital+Solutions;PHP+%7C+Laravel+%7C+JavaScript+%7C+MySQL;Developing+Business-Oriented+Applications;Always+Learning%2C+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=20C997\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Digital+Solutions;PHP+%7C+Laravel+%7C+JavaScript+%7C+MySQL;Developing+Business-Oriented+Applications;Always+Learning%2C+Always+Building)" alt="Typing SVG" /> \</p>
+
+\<p align="center">   \<a href="[https://mosharafhparvez.vercel.app/](https://mosharafhparvez.vercel.app/)">     \<img src="[https://img.shields.io/badge/🌐\_Portfolio-20C997?style=for-the-badge&logoColor=white](https://img.shields.io/badge/🌐_Portfolio-20C997?style=for-the-badge\&logoColor=white)" alt="Portfolio"/>   \</a>   \<a href="mailto\:parveznbh2026\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>   \<a href="[https://www.linkedin.com/in/md-mosharaf-hossain-144917231/](https://www.linkedin.com/in/md-mosharaf-hossain-144917231/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/MOSHARAFhPARVEZ](https://github.com/MOSHARAFhPARVEZ)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
 
 ---
 
-### 🧠 About Me
+## 🚀 About Me
 
-I'm a passionate **Web & Software Developer** from Bangladesh with approximately 2 years of experience building dynamic, scalable, and business-oriented web applications.
+I'm a Web & Software Developer from **Bangladesh**, passionate about building scalable web applications and practical business software solutions.
 
-My primary expertise is in **PHP, Laravel, JavaScript, MySQL, and modern frontend technologies**.
+With approximately **2 years of professional experience**, I specialize in backend development, full-stack application development, database management, and business-oriented software systems.
 
-I have experience developing and maintaining:
+My primary technology stack includes **PHP, Laravel, JavaScript, MySQL, and modern frontend technologies**.
 
-- Enterprise Resource Planning (ERP)
-- Customer Relationship Management (CRM)
-- Human Resource Management (HRM)
-- Project Management Systems (PMS)
-- Point of Sale (POS) Systems
-- E-commerce & Multi-vendor Platforms
-- Restaurant Management Systems
-- Real Estate & Construction Management Software
-- Accounting & Business Management Solutions
+I enjoy transforming complex business requirements into efficient, maintainable, and user-friendly digital solutions.
 
-I enjoy transforming complex business requirements into practical, efficient, and user-friendly software solutions.
+- 💻 Focused on Web & Software Development
+- ⚙️ Specialized in PHP & Laravel
+- 🗄️ Experienced in database design and management
+- 🏢 Interested in ERP, CRM, HRM, POS & business automation
+- 🤝 Experienced in project planning and team coordination
+- 🌱 Always exploring new technologies and improving my skills
 
----
-
-### 💻 Technical Skills
-
-**Frontend Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-
-**Backend Development**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-
-**Database**
-
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Tools & Technologies**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+> **Turning Ideas Into Digital Reality.**
 
 ---
 
-### 🚀 Featured Projects
+## 🛠️ Tech Stack & Tools
 
-| Project | Description |
-|---|---|
-| [Personal Portfolio](https://mosharafhparvez.vercel.app/) | Professional portfolio showcasing skills, experience, and development projects. |
-| [NGC Journalist Association](https://ngcjournalistassociation.com/) | Official website for Noakhali Government College Journalist Association. |
-| [NGCAPC Photography Club](https://ngcapc.com/) | Photography club website and digital platform. |
-| [RestoraX](https://restorax.jerseyhaat.com/) | Restaurant management and POS solution. |
-| [ChickenShop31](https://chickenshop31.fr/) | Restaurant website and business management solution. |
-| [Woksushis](http://woksushis.fr/) | Restaurant website and management solution. |
-| [Jersey Haat E-commerce](https://demo-ecom.jerseyhaat.com/) | E-commerce platform with CRM, customer management, inventory, and loyalty points. |
+### Frontend
 
-More projects: [Explore My Portfolio](https://mosharafhparvez.vercel.app/)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,jquery,bootstrap,tailwind](https://skillicons.dev/icons?i=html,css,js,jquery,bootstrap,tailwind)" alt="Frontend Skills"/>
+\</p>
+
+### Backend
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel](https://skillicons.dev/icons?i=php,laravel)" alt="Backend Skills"/>
+\</p>
+
+### Database & Development Tools
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,git,github,postman,vscode](https://skillicons.dev/icons?i=mysql,git,github,postman,vscode)" alt="Development Tools"/> \</p>
 
 ---
 
-### 🧩 Areas of Expertise
+## 💼 Professional Experience
+
+| Period              | Position                      | Organization   |
+| ------------------- | ----------------------------- | -------------- |
+| Apr 2025 – Aug 2026 | **Assistant Project Manager** | N. I. Biz Soft |
+| Oct 2024 – Apr 2025 | **Full Stack Developer**      | N. I. Biz Soft |
+| Jun 2024 – Oct 2024 | **Intern**                    | N. I. Biz Soft |
+
+**Professional Highlights**
+
+- Project planning, task distribution, and team coordination.
+- Full-stack web application development and maintenance.
+- Backend functionality, database management, and API integration.
+- Collaboration with development teams to deliver business solutions.
+
+---
+
+## 🧩 Areas of Expertise
+
+\<table>   \<tr>     \<td align="center" width="25%">       \<h3>🏢\</h3>       \<b>Enterprise Systems\</b>       \<br/>\<sub>ERP · CRM · HRM · PMS\</sub>     \</td>     \<td align="center" width="25%">       \<h3>🛒\</h3>       \<b>E-commerce\</b>       \<br/>\<sub>Multi-vendor · Multi-branch\</sub>     \</td>     \<td align="center" width="25%">       \<h3>🍽️\</h3>       \<b>Restaurant Solutions\</b>       \<br/>\<sub>POS · Order Management\</sub>     \</td>     \<td align="center" width="25%">       \<h3>⚙️\</h3>       \<b>Custom Software\</b>       \<br/>\<sub>Business Automation\</sub>     \</td>   \</tr> \</table>
 
 - Full-Stack Web Application Development
-- Laravel Application Architecture
-- Database Design & Management
+- Laravel Application Development
 - RESTful API Development
+- Database Design & Management
 - Business Process Automation
-- E-commerce Development
-- ERP, CRM & HRM Solutions
-- POS & Restaurant Management Systems
-- Multi-Branch Business Management
 - Application Maintenance & Optimization
 - Project Planning & Team Coordination
 
 ---
 
-### 🎓 Certifications
+## 🌟 Featured Projects
 
-- Front-End Development — Creative IT Institute
-- Back-End Development — Creative IT Institute
-- Graphic Design — Aptech IT
+\<table>   \<tr>     \<td width="50%">       \<h3>🌐 NGC Journalist Association\</h3>       \<p>Official website of Noakhali Government College Journalist Association.\</p>       \<a href="[https://ngcjournalistassociation.com/](https://ngcjournalistassociation.com/)">Visit Website ↗\</a>     \</td>     \<td width="50%">       \<h3>📸 NGCAPC Photography Club\</h3>       \<p>Photography club website and digital platform.\</p>       \<a href="[https://ngcapc.com/](https://ngcapc.com/)">Visit Website ↗\</a>     \</td>   \</tr>   \<tr>     \<td width="50%">       \<h3>🍽️ RestoraX\</h3>       \<p>Restaurant management and Point of Sale solution.\</p>       \<a href="[https://restorax.jerseyhaat.com/](https://restorax.jerseyhaat.com/)">Explore Project ↗\</a>     \</td>     \<td width="50%">       \<h3>🍗 ChickenShop31\</h3>       \<p>Restaurant website and business management solution.\</p>       \<a href="[https://chickenshop31.fr/](https://chickenshop31.fr/)">Visit Website ↗\</a>     \</td>   \</tr>   \<tr>     \<td width="50%">       \<h3>🍣 Woksushis\</h3>       \<p>Restaurant website and management solution.\</p>       \<a href="[http://woksushis.fr/](http://woksushis.fr/)">Visit Website ↗\</a>     \</td>     \<td width="50%">       \<h3>🛍️ Jersey Haat E-commerce\</h3>       \<p>E-commerce platform with CRM, customer management, inventory, and loyalty points.\</p>       \<a href="[https://demo-ecom.jerseyhaat.com/](https://demo-ecom.jerseyhaat.com/)">Explore Project ↗\</a>     \</td>   \</tr> \</table>
+
+\<p align="center">   \<a href="[https://mosharafhparvez.vercel.app/](https://mosharafhparvez.vercel.app/)">     \<img src="[https://img.shields.io/badge/Explore_All_Projects-20C997?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Explore_All_Projects-20C997?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Explore Portfolio"/>   \</a> \</p>
 
 ---
 
-### 🌟 Activities & Recognition
+## 🎓 Education
+
+- **Higher Secondary Certificate (HSC)** — National Model College | 2020–2022
+- **Secondary School Certificate (SSC)** — Arun Chandra High School | 2020
+
+---
+
+## 📜 Certifications
+
+- **Front-End Development** — Creative IT Institute
+- **Back-End Development** — Creative IT Institute
+- **Graphic Design** — Aptech IT
+
+---
+
+## 🏆 Activities & Recognition
+
+**Leadership & Community Involvement**
 
 - General Secretary — Noakhali Blood Hunter
 - Organizing Secretary — Badhan, Noakhali Govt. College Unit
 - Upazila Ambassador — Nijer Bolar Moto Ekta Golpo Foundation
+
+**Awards & Recognition**
+
 - 🏅 Best Activity Award — Noakhali Blood Hunter
 - 🏅 Emerging Organizer Award — Badhan
 
 ---
 
-### ❤️ Interests
+## 📊 GitHub Statistics
 
-`Software Development` • `Problem Solving` • `Open Source` • `Technology` • `Learning & Innovation`
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=MOSHARAFhPARVEZ&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=MOSHARAFhPARVEZ\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats"/>   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MOSHARAFhPARVEZ&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=MOSHARAFhPARVEZ\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> \</p>
 
----
-
-### ✍️ My Philosophy
-
-> Turning Ideas Into Digital Reality.
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=MOSHARAFhPARVEZ&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=MOSHARAFhPARVEZ\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/> \</p>
 
 ---
 
-### 📫 Connect With Me
+## 🤝 Let's Connect
 
-<p align="left">
-  <a href="mailto:parveznbh2026@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://wa.me/8801834234604">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/md-mosharaf-hossain-144917231/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/MOSHARAFhPARVEZ">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+I'm always interested in connecting with developers, collaborating on meaningful projects, and exploring opportunities to build useful software solutions.
 
----
+\<p align="center">
+&#x20; \<a href="mailto\:parveznbh2026\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20; \</a>
+&#x20; \<a href="[https://wa.me/8801834234604](https://wa.me/8801834234604)">
+&#x20;   \<img src="[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/md-mosharaf-hossain-144917231/](https://www.linkedin.com/in/md-mosharaf-hossain-144917231/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/MOSHARAFhPARVEZ](https://github.com/MOSHARAFhPARVEZ)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \</a>
+\</p>
 
-<p align="center">
-  <sub>✨ Turning Ideas Into Digital Reality | Md Mosharaf Hossain (MH) ✨</sub>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=MOSHARAFhPARVEZ&label=Profile%20Views&color=20C997&style=flat](https://komarev.com/ghpvc/?username=MOSHARAFhPARVEZ\&label=Profile%20Views\&color=20C997\&style=flat)" alt="Profile Views"/>
+\</p>
+
+\<p align="center">
+&#x20; \<b>✨ Turning Ideas Into Digital Reality ✨\</b>
+&#x20; \<br/>
+&#x20; \<sub>Md Mosharaf Hossain (MH) · Bangladesh\</sub>
+\</p>
