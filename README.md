@@ -28,7 +28,7 @@
 
 I'm a Web & Software Developer from **Bangladesh**, passionate about building scalable web applications and practical business software solutions.
 
-With approximately **2 years of professional experience**, I specialize in backend development, full-stack application development, database management, and business-oriented software systems.
+With **over two years of professional experience**, I specialize in backend development, full-stack application development, database management, and business-oriented software systems.
 
 My primary technology stack includes **PHP, Laravel, JavaScript, MySQL, and modern frontend technologies**.
 
