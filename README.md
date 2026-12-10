@@ -2,9 +2,24 @@
 
 \<h3 align="center">Web & Software Developer | PHP & Laravel Specialist\</h3>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=20C997&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Digital+Solutions;PHP+%7C+Laravel+%7C+JavaScript+%7C+MySQL;Developing+Business-Oriented+Applications;Always+Learning%2C+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=20C997\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Digital+Solutions;PHP+%7C+Laravel+%7C+JavaScript+%7C+MySQL;Developing+Business-Oriented+Applications;Always+Learning%2C+Always+Building)" alt="Typing SVG" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=20C997&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Digital+Solutions;PHP+%7C+Laravel+%7C+JavaScript+%7C+MySQL;Developing+Business-Oriented+Applications;Always+Learning%2C+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=20C997\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Digital+Solutions;PHP+%7C+Laravel+%7C+JavaScript+%7C+MySQL;Developing+Business-Oriented+Applications;Always+Learning%2C+Always+Building)" alt="Typing SVG" />
+\</p>
 
-\<p align="center">   \<a href="[https://mosharafhparvez.vercel.app/](https://mosharafhparvez.vercel.app/)">     \<img src="[https://img.shields.io/badge/🌐\_Portfolio-20C997?style=for-the-badge&logoColor=white](https://img.shields.io/badge/🌐_Portfolio-20C997?style=for-the-badge\&logoColor=white)" alt="Portfolio"/>   \</a>   \<a href="mailto\:parveznbh2026\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>   \<a href="[https://www.linkedin.com/in/md-mosharaf-hossain-144917231/](https://www.linkedin.com/in/md-mosharaf-hossain-144917231/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/MOSHARAFhPARVEZ](https://github.com/MOSHARAFhPARVEZ)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://mosharafhparvez.vercel.app/](https://mosharafhparvez.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-20C997?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-20C997?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:parveznbh2026\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/md-mosharaf-hossain-144917231/](https://www.linkedin.com/in/md-mosharaf-hossain-144917231/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/MOSHARAFhPARVEZ](https://github.com/MOSHARAFhPARVEZ)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \</a>
+\</p>
 
 ---
 
@@ -45,7 +60,9 @@ I enjoy transforming complex business requirements into efficient, maintainable,
 
 ### Database & Development Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,git,github,postman,vscode](https://skillicons.dev/icons?i=mysql,git,github,postman,vscode)" alt="Development Tools"/> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,git,github,postman,vscode](https://skillicons.dev/icons?i=mysql,git,github,postman,vscode)" alt="Development Tools"/>
+\</p>
 
 ---
 
@@ -68,7 +85,7 @@ I enjoy transforming complex business requirements into efficient, maintainable,
 
 ## 🧩 Areas of Expertise
 
-\<table>   \<tr>     \<td align="center" width="25%">       \<h3>🏢\</h3>       \<b>Enterprise Systems\</b>       \<br/>\<sub>ERP · CRM · HRM · PMS\</sub>     \</td>     \<td align="center" width="25%">       \<h3>🛒\</h3>       \<b>E-commerce\</b>       \<br/>\<sub>Multi-vendor · Multi-branch\</sub>     \</td>     \<td align="center" width="25%">       \<h3>🍽️\</h3>       \<b>Restaurant Solutions\</b>       \<br/>\<sub>POS · Order Management\</sub>     \</td>     \<td align="center" width="25%">       \<h3>⚙️\</h3>       \<b>Custom Software\</b>       \<br/>\<sub>Business Automation\</sub>     \</td>   \</tr> \</table>
+\<table>   \<tr>     \<td align="center" width="25%">       \<h3>🏢\</h3>       \<b>Enterprise Systems\</b>       \<br/>       \<sub>ERP · CRM · HRM · PMS\</sub>     \</td>     \<td align="center" width="25%">       \<h3>🛒\</h3>       \<b>E-commerce\</b>       \<br/>       \<sub>Multi-vendor · Multi-branch\</sub>     \</td>     \<td align="center" width="25%">       \<h3>🍽️\</h3>       \<b>Restaurant Solutions\</b>       \<br/>       \<sub>POS · Order Management\</sub>     \</td>     \<td align="center" width="25%">       \<h3>⚙️\</h3>       \<b>Custom Software\</b>       \<br/>       \<sub>Business Automation\</sub>     \</td>   \</tr> \</table>
 
 - Full-Stack Web Application Development
 - Laravel Application Development
